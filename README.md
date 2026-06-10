@@ -153,27 +153,6 @@ Add your `ANTHROPIC_API_KEY` as an environment variable in the Vercel dashboard.
 - **Styling**: Tailwind CSS v4
 - **Validation**: Zod
 
-## Bonus: CSUN dual-view logo → STL/OBJ generator
-
-A standalone 3D-print generator inspired by the 1975 tube-letter sculpture at
-California State University, Northridge: four organic tube letters that read
-**csun** from the front and, because each letter is sheared diagonally through
-depth, read **csun** again from the side, 90° around.
-
-- **Web viewer / exporter**: run `npm run dev` and open
-  [http://localhost:3000/csun-3d/index.html](http://localhost:3000/csun-3d/index.html)
-  (or serve the folder statically: `npx serve public/csun-3d`). Orbit the model,
-  tune letter height, tube thickness, spacing, wobble and base, then download
-  **STL** or **OBJ**.
-- **CLI**: `node scripts/generate-csun-stl.mjs` writes `out/csun-logo.stl` and
-  `out/csun-logo.obj` with default settings, verifies every shell is
-  watertight, and prints ASCII silhouettes of both reading directions.
-
-Exports are in millimetres, Z-up, sitting flat on the build plate — drop them
-straight into Bambu Studio. Default footprint ≈ 210 × 203 mm (fits X1/P1/A1
-beds; scale down ~70% in the slicer for an A1 mini). Print flat on the base
-plank with tree supports for the tube overhangs.
-
 ## License
 
 MIT — use it for anything.
